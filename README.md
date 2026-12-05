@@ -48,6 +48,9 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pa-philos&theme=github_dark" alt="PA-Philos GitHub Stats"/>
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pa-philos&theme=github_dark" alt="Repos per Language"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pa-philos&theme=github_dark" alt="PA-Philos Profile Details"/>
+  <br/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pa-philos&theme=github_dark" alt="PA-Philos GitHub Stats"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pa-philos&theme=github_dark" alt="Repos per Language"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pa-philos&theme=github_dark" alt="Top Languages by Commit"/>
 </div>
